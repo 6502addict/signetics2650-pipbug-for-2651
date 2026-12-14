@@ -165,10 +165,10 @@ architecture rtl of pipbug2651_top is
     --------------------------------------------------------------------------
     constant CLOCK_HZ       : positive := 27_000_000;          -- FPGA clock speed
     constant VIDEO_CLOCK_HZ : positive := 25_200_000;
-    constant CPU_SPEED_MHZ  : positive range 1 to 10 := 10;    -- CPU speed in MHz: 1, 2 ... 10 (2650A = 2)    
+    constant CPU_SPEED_MHZ  : positive range 1 to 10 := 2;     -- CPU speed in MHz: 1, 2 ... 10 (2650A = 2)    
     constant CPU_BAUD       : positive := 9600;                -- the serial line, MR2 of the 2651 is not used
-    constant MEMORY_SIZE_KB : positive range 2 to 32 := 32;     -- memory in KB: 2, 4, 8, 16, 32 (ROM included)  
-    constant KBD_BAUD       : positive := 9600;               -- usb keyboard serial line speed
+    constant MEMORY_SIZE_KB : positive range 2 to 32 := 32;    -- memory in KB: 2, 4, 8, 16, 32 (ROM included)  
+    constant KBD_BAUD       : positive := 9600;                -- usb keyboard serial line speed
     constant KBD_UPPERCASE  : boolean  := true;
 
     --------------------------------------------------------------------------
