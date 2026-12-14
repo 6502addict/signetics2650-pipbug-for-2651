@@ -1,20 +1,20 @@
 
 
-BINS = ~/bin/as2650 ~/bin/dis2650 ~/bin/s19bin
+BINS = as2650 dis2650 s19bin
 
 .PHONY: all clean distclean
 .DELETE_ON_ERROR:
 
 all: $(BINS)
 
-~/bin/as2650: as2650.c
-	cc -o ~/bin/as2650 as2650.c
+as2650: as2650.c
+	cc -o as2650 as2650.c
 
-~/bin/dis2650: dis2650.c
-	cc -o ~/bin/dis2650 dis2650.c
+dis2650: dis2650.c
+	cc -o dis2650 dis2650.c
 
-~/bin/s19bin: s19bin.c
-	cc -o ~/bin/s19bin s19bin.c
+s19bin: s19bin.c
+	cc -o s19bin s19bin.c
 
 
 clean:
