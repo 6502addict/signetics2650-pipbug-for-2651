@@ -1,0 +1,28 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW1NR-9C" pn="GW1NR-LV9QN88PC6/I5">gw1nr9c-004</Device>
+    <FileList>
+        <File path="src/modules/clock_divider.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/modules/cpu2650.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/modules/kbd_receiver.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/modules/pci2651.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/modules/ram_block.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/modules/uart_receive.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/modules/uart_send.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/pipbug2651_core.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/pipbug2651_rom.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/pipbug2651_top.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/terminal_hdmi/dvi_output.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/terminal_hdmi/font_rom_8x16.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/terminal_hdmi/terminal_hdmi.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/terminal_hdmi/text_ram.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/terminal_hdmi/text_terminal.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/terminal_hdmi/tmds_encoder.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/terminal_hdmi/video_hdmi_text.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/pipbug.cst" type="file.cst" enable="1"/>
+        <File path="src/pipbug.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>
