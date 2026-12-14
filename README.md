@@ -1,10 +1,11 @@
+<img width="3320" height="2080" alt="system_pipbug" src="https://github.com/user-attachments/assets/b011f3d6-887f-4bf2-b60a-5b3a4e926f81" />
 # signetics2650-pipbug-for-2651
 
 A Signetics 2650 computer on a Tang Nano 9K, written in VHDL. It runs PIPBUG
 modified to talk to a Signetics 2651 serial port, and it has an HDMI text
 terminal (40 or 80 columns) with a USB keyboard.
 
-<img width="3320" height="2080" alt="pipbug_system" src="https://github.com/user-attachments/assets/69b5a785-1c07-4155-a199-569655678038" />
+<img width="3320" height="2080" alt="system_pipbug" src="https://github.com/user-attachments/assets/b011f3d6-887f-4bf2-b60a-5b3a4e926f81" />
 
 ## What you get
 
