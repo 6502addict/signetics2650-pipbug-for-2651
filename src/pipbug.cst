@@ -1,1 +1,26 @@
+IO_LOC  "clk" 52;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
 
+IO_LOC  "reset_n" 4;
+IO_PORT "reset_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC  "mode_btn_n" 3;
+IO_PORT "mode_btn_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC "tmds_d_p[0]" 71,70;
+IO_PORT "tmds_d_p[0]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tmds_d_p[1]" 73,72;
+IO_PORT "tmds_d_p[1]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tmds_d_p[2]" 75,74;
+IO_PORT "tmds_d_p[2]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tmds_clk_p" 69,68;
+IO_PORT "tmds_clk_p" PULL_MODE=NONE DRIVE=8;
+
+
+IO_LOC  "kbd_rx" 32;
+IO_PORT "kbd_rx" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC  "serial_in" 18;
+IO_PORT "serial_in" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "serial_out" 17;
+IO_PORT "serial_out" IO_TYPE=LVCMOS33 DRIVE=8;
