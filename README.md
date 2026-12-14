@@ -134,5 +134,8 @@ These warnings are normal and do not stop the design from working:
 - The HDMI pin definitions come from the Sipeed Tang Nano 9K examples.
 - PIPBUG is a Signetics monitor. rebuild from https://frank.pocnet.net/other/sos/Philips_2650/Philips_(Signetics)_2650_SS50.pdf
 - The keyboard firmware uses the Raspberry Pi pico-sdk.
-
+- this development would have never existed without the help of claude sonnet
+  a great source of information, compilation of date, creation of some modules from my old code 
+  (example converting my mc6850 uart into pci2650.so) recreation of pipbug source from pdf.
+  
 The code in this repository is under the BSD 3-Clause licence, see `LICENSE`.
